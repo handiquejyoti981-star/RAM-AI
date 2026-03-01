@@ -1,0 +1,9 @@
+{
+  "name": "Ram AI 2050",
+  "description": "The original and most advanced AI agent in India, featuring autonomous control, market intelligence, and professional media editing.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}

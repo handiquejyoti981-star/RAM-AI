@@ -1,0 +1,21 @@
+{
+  "name": "Ram AI 2050",
+  "short_name": "Ram AI",
+  "description": "The ultimate autonomous AI Agent from the year 2050.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020408",
+  "theme_color": "#06b6d4",
+  "icons": [
+    {
+      "src": "https://picsum.photos/192/192",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://picsum.photos/512/512",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
